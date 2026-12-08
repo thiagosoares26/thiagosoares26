@@ -1,9 +1,9 @@
 ## Welcome to my profile
 <img top=0 align="right" alt="GIF" src="https://github.com/abhisheknaiidu/abhisheknaiidu/blob/master/code.gif?raw=true" width="350" height="210" />
 
-  - 😎 I'm 20 years old
+  - 😎 I'm 21 years old
   - 🗺️ From Brazil, São Paulo
-  - 👾 Computer Science (5/8)
+  - 👾 Computer Science (7/8)
 
     <br><br>
 
